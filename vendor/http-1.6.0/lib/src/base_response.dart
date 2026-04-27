@@ -145,10 +145,10 @@ extension HeadersWithSplitValues on BaseResponse {
   /// The header names are converted to lowercase and stored with their
   /// associated header values.
   ///
-  /// Cookies can be parsed using the dart:io `Cookie` class:
+  /// Cookies can be parsed using the /home/od8/test/dart/imp_local/vendor/dart_io `Cookie` class:
   ///
   /// ```dart
-  /// import "dart:io";
+  /// import "/home/od8/test/dart/imp_local/vendor/dart_io";
   /// import "/home/od8/test/dart/imp_local/vendor/http-1.6.0/lib/http.dart";
   ///
   /// void main() async {

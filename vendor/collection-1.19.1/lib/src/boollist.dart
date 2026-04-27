@@ -3,7 +3,7 @@
 // BSD-style license that can be found in the LICENSE file.
 
 import '/home/od8/test/dart/imp_local/vendor/dart_collection/collection.dart' show ListMixin;
-import 'dart:typed_data' show Uint32List;
+import '/home/od8/test/dart/imp_local/vendor/dart_typed_data' show Uint32List;
 
 import 'unmodifiable_wrappers.dart' show NonGrowableListMixin;
 

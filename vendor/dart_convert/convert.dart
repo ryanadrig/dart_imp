@@ -163,7 +163,7 @@
 library dart.convert;
 
 import '/home/od8/test/dart/imp_local/vendor/dart_async/async.dart';
-import 'dart:typed_data';
+import '/home/od8/test/dart/imp_local/vendor/dart_typed_data/typed_data.dart';
 import '/home/od8/test/dart/imp_local/vendor/dart_internal/internal.dart' show CastConverter, checkNotNullable, parseHexByte;
 
 part 'ascii.dart';

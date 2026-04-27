@@ -3,7 +3,7 @@
 // BSD-style license that can be found in the LICENSE file.
 
 import '/home/od8/test/dart/imp_local/vendor/dart_convert/convert.dart';
-import 'dart:typed_data';
+import '/home/od8/test/dart/imp_local/vendor/dart_typed_data';
 
 /// The ISO-8859-2/Latin-2 (Eastern European) code page.
 final CodePage latin2 =

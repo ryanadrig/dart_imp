@@ -3,7 +3,7 @@
 // BSD-style license that can be found in the LICENSE file.
 
 import '/home/od8/test/dart/imp_local/vendor/dart_async/async.dart';
-import 'dart:io';
+import '/home/od8/test/dart/imp_local/vendor/dart_io';
 
 import 'package:async/async.dart';
 
@@ -19,7 +19,7 @@ int _computeAddressInUseErrno() {
   return 98;
 }
 
-/// An implementation of `dart:io`'s [HttpServer] that wraps multiple servers
+/// An implementation of `/home/od8/test/dart/imp_local/vendor/dart_io`'s [HttpServer] that wraps multiple servers
 /// and forwards methods to all of them.
 ///
 /// This is useful for serving the same application on multiple network

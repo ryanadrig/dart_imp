@@ -1,4 +1,4 @@
-import 'dart:io';
+import '/home/od8/test/dart/imp_local/vendor/dart_io';
 
 import 'package:html/dom.dart' show Element;
 import 'package:html/parser.dart' show parse;

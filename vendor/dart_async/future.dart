@@ -68,13 +68,13 @@ abstract class FutureOr<T> {
 ///
 /// Example:
 /// ```dart
-/// import "dart:io";
+/// import "/home/od8/test/dart/imp_local/vendor/dart_io";
 /// Future<bool> fileContains(String path, String needle) async {
 ///    var haystack = await File(path).readAsString();
 ///    return haystack.contains(needle);
 /// }
 /// ```
-/// Here the `File.readAsString` method from `dart:io` is an asynchronous
+/// Here the `File.readAsString` method from `/home/od8/test/dart/imp_local/vendor/dart_io` is an asynchronous
 /// function returning a `Future<String>`.
 /// The `fileContains` function is marked with `async` right before its body,
 /// which means that you can use `await` inside it,
@@ -92,7 +92,7 @@ abstract class FutureOr<T> {
 /// If a future completes with an *error*, awaiting that future will
 /// (re-)throw that error. In the example here, we can add error checking:
 /// ```dart
-/// import "dart:io";
+/// import "/home/od8/test/dart/imp_local/vendor/dart_io";
 /// Future<bool> fileContains(String path, String needle) async {
 ///   try {
 ///     var haystack = await File(path).readAsString();

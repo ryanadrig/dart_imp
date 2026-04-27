@@ -97,10 +97,10 @@ abstract class StreamSinkBase<T> extends EventSinkBase<T>
   }
 }
 
-/// An abstract class that implements `dart:io`'s `IOSink`'s API in terms of
+/// An abstract class that implements `/home/od8/test/dart/imp_local/vendor/dart_io`'s `IOSink`'s API in terms of
 /// [onAdd], [onError], [onClose], and [onFlush] methods.
 ///
-/// Because `IOSink` is defined in `dart:io`, this can't officially implement
+/// Because `IOSink` is defined in `/home/od8/test/dart/imp_local/vendor/dart_io`, this can't officially implement
 /// it. However, it's designed to match its API exactly so that subclasses can
 /// implement `IOSink` without any additional modifications.
 ///
@@ -108,12 +108,12 @@ abstract class StreamSinkBase<T> extends EventSinkBase<T>
 /// called or during a call to [addStream].
 @Deprecated('Will be removed in the next major release')
 abstract class IOSinkBase extends StreamSinkBase<List<int>> {
-  /// See `IOSink.encoding` from `dart:io`.
+  /// See `IOSink.encoding` from `/home/od8/test/dart/imp_local/vendor/dart_io`.
   Encoding encoding;
 
   IOSinkBase([this.encoding = utf8]);
 
-  /// See `IOSink.flush` from `dart:io`.
+  /// See `IOSink.flush` from `/home/od8/test/dart/imp_local/vendor/dart_io`.
   ///
   /// Because this base class doesn't do any buffering of its own, [flush]
   /// always completes immediately.

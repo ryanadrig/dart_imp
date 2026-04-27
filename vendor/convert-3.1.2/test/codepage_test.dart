@@ -3,8 +3,8 @@
 // BSD-style license that can be found in the LICENSE file.
 
 import '/home/od8/test/dart/imp_local/vendor/dart_convert/convert.dart';
-import 'dart:core';
-import 'dart:typed_data';
+import '/home/od8/test/dart/imp_local/vendor/dart_core';
+import '/home/od8/test/dart/imp_local/vendor/dart_typed_data';
 
 import '/home/od8/test/dart/imp_local/vendor/convert-3.1.2/lib/convert.dart';
 import 'package:test/test.dart';

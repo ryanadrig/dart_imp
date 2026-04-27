@@ -7,7 +7,7 @@
 ///
 /// To use this library in your code:
 /// ```dart
-/// import 'dart:typed_data';
+/// import '/home/od8/test/dart/imp_local/vendor/dart_typed_data';
 /// ```
 /// {@category Core}
 /// {@canonicalFor /home/od8/test/dart/imp_local/vendor/dart_internal/internal.dart.BytesBuilder}

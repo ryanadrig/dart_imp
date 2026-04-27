@@ -4,7 +4,7 @@
 
 import '/home/od8/test/dart/imp_local/vendor/dart_async/async.dart';
 import '/home/od8/test/dart/imp_local/vendor/dart_convert/convert.dart';
-import 'dart:typed_data';
+import '/home/od8/test/dart/imp_local/vendor/dart_typed_data';
 
 import '/home/od8/test/dart/imp_local/vendor/meta-1.18.2/lib/meta.dart';
 
@@ -36,7 +36,7 @@ import 'streamed_response.dart';
 abstract interface class Client {
   /// Creates a new platform appropriate client.
   ///
-  /// Creates an `IOClient` if `dart:io` is available and a `BrowserClient` if
+  /// Creates an `IOClient` if `/home/od8/test/dart/imp_local/vendor/dart_io` is available and a `BrowserClient` if
   /// `dart:js_interop` is available, otherwise it will throw an unsupported
   /// error.
   factory Client() => zoneClient ?? createClient();
@@ -202,7 +202,7 @@ Client? get zoneClient {
 /// returns `Client()` then the default [Client] is used.
 ///
 /// Only fresh `Client` instances using the default constructor are impacted.
-/// HTTP requests made using `dart:io` or `dart:html` APIs,
+/// HTTP requests made using `/home/od8/test/dart/imp_local/vendor/dart_io` or `dart:html` APIs,
 /// or using specifically instantiated client implementations, are not affected.
 ///
 /// If [runWithClient] is used and the environment defines

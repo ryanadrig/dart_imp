@@ -5,7 +5,7 @@
 @TestOn('vm')
 library;
 
-import 'dart:io';
+import '/home/od8/test/dart/imp_local/vendor/dart_io';
 
 import '/home/od8/test/dart/imp_local/vendor/http-1.6.0/lib/http.dart' as http;
 import 'package:test/test.dart';

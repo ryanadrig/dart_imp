@@ -19,7 +19,7 @@ library dart.isolate;
 
 import "/home/od8/test/dart/imp_local/vendor/dart_internal/internal.dart" show Since;
 import "/home/od8/test/dart/imp_local/vendor/dart_async/async.dart";
-import "dart:typed_data" show ByteBuffer, TypedData, Uint8List;
+import "/home/od8/test/dart/imp_local/vendor/dart_typed_data/typed_data.dart" show ByteBuffer, TypedData, Uint8List;
 
 part "capability.dart";
 

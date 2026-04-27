@@ -1,6 +1,6 @@
 // ignore_for_file: unnecessary_lambdas
 
-import 'dart:io';
+import '/home/od8/test/dart/imp_local/vendor/dart_io';
 
 import '/home/od8/test/dart/imp_local/vendor/xml-6.6.1/lib/xml.dart';
 import '/home/od8/test/dart/imp_local/vendor/xml-6.6.1/lib/xml_events.dart';

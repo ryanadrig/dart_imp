@@ -4,7 +4,7 @@
 
 import '/home/od8/test/dart/imp_local/vendor/dart_async/async.dart';
 import '/home/od8/test/dart/imp_local/vendor/dart_convert/convert.dart';
-import 'dart:typed_data';
+import '/home/od8/test/dart/imp_local/vendor/dart_typed_data';
 
 /// A stream of chunks of bytes representing a single piece of data.
 final class ByteStream extends StreamView<List<int>> {

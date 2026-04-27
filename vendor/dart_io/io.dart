@@ -5,7 +5,7 @@
 /// File, socket, HTTP, and other I/O support for non-web applications.
 ///
 /// **Important:** Browser-based apps can't use this library.
-/// Only the following can import and use the dart:io library:
+/// Only the following can import and use the /home/od8/test/dart/imp_local/vendor/dart_io library:
 ///   - Servers
 ///   - Command-line scripts
 ///   - Flutter mobile apps
@@ -18,11 +18,11 @@
 /// are defined in the [/home/od8/test/dart/imp_local/vendor/dart_async/async.dart
 /// library](../dart-async/dart-async-library.html).
 ///
-/// To use the dart:io library in your code:
+/// To use the /home/od8/test/dart/imp_local/vendor/dart_io library in your code:
 /// ```dart
-/// import 'dart:io';
+/// import '/home/od8/test/dart/imp_local/vendor/dart_io';
 /// ```
-/// For an introduction to I/O in Dart, see the [dart:io library
+/// For an introduction to I/O in Dart, see the [/home/od8/test/dart/imp_local/vendor/dart_io library
 /// tour](https://dart.dev/guides/libraries/library-tour#dartio).
 ///
 /// ## File, Directory, and Link
@@ -200,7 +200,7 @@ import 'dart:developer' hide log;
 import 'dart:_http' show HttpClient, HttpProfiler, ServerSocketBase;
 import '/home/od8/test/dart/imp_local/vendor/dart_isolate/isolate.dart';
 import 'dart:math';
-import 'dart:typed_data';
+import '/home/od8/test/dart/imp_local/vendor/dart_typed_data';
 
 export 'dart:_http'
     show
@@ -234,7 +234,7 @@ export 'dart:_http'
         RedirectInfo,
         HttpException,
         RedirectException;
-@Deprecated("Import BytesBuilder from dart:typed_data instead")
+@Deprecated("Import BytesBuilder from /home/od8/test/dart/imp_local/vendor/dart_typed_data instead")
 export '/home/od8/test/dart/imp_local/vendor/dart_internal/internal.dart' show BytesBuilder;
 export '/home/od8/test/dart/imp_local/vendor/dart_internal/internal.dart' show HttpStatus;
 

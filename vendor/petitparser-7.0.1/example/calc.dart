@@ -1,7 +1,7 @@
 /// Calculator from the tutorial.
 library;
 
-import 'dart:io';
+import '/home/od8/test/dart/imp_local/vendor/dart_io';
 import 'dart:math';
 
 import '/home/od8/test/dart/imp_local/vendor/petitparser-7.0.1/lib/petitparser.dart';

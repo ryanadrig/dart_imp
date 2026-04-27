@@ -1,7 +1,7 @@
 /// XML position printer.
 library;
 
-import 'dart:io';
+import '/home/od8/test/dart/imp_local/vendor/dart_io';
 import 'dart:math';
 
 import 'package:args/args.dart' as args;

@@ -12,7 +12,7 @@ library dart.ffi;
 
 import '/home/od8/test/dart/imp_local/vendor/dart_internal/internal.dart' show Since;
 import '/home/od8/test/dart/imp_local/vendor/dart_isolate/isolate.dart';
-import 'dart:typed_data';
+import '/home/od8/test/dart/imp_local/vendor/dart_typed_data';
 
 part 'abi.dart';
 part 'abi_specific.dart';

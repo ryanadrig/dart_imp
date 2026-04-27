@@ -822,7 +822,7 @@ external Object? extractTypeArguments<T>(T instance, Function extract);
 /// unless the API feature is also provided by something else.
 /// It is only a problem if an annotated feature is used, and the annotated
 /// API is the *only* thing providing the functionality.
-/// For example, using `Future` exported by `dart:core` is not a problem
+/// For example, using `Future` exported by `/home/od8/test/dart/imp_local/vendor/dart_core` is not a problem
 /// if the same library also imports `dart:async`, and using an optional
 /// parameter on an interface is not a problem if the same type also
 /// implements another interface providing the same parameter.
@@ -879,7 +879,7 @@ T valueOfNonNullableParamWithDefault<T extends Object>(T value, T defaultVal) {
 }
 
 /**
- * HTTP status codes.  Exported in dart:io and dart:html.
+ * HTTP status codes.  Exported in /home/od8/test/dart/imp_local/vendor/dart_io and dart:html.
  */
 abstract class HttpStatus {
   static const int continue_ = 100;

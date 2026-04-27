@@ -2,7 +2,7 @@
 // for details. All rights reserved. Use of this source code is governed by a
 // BSD-style license that can be found in the LICENSE file.
 
-part of "dart:io";
+part of "/home/od8/test/dart/imp_local/vendor/dart_io";
 
 class _Directory extends FileSystemEntity implements Directory {
   final String _path;

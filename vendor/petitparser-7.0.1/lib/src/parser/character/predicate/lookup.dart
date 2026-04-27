@@ -1,4 +1,4 @@
-import 'dart:typed_data';
+import '/home/od8/test/dart/imp_local/vendor/dart_typed_data';
 
 import '/home/od8/test/dart/imp_local/vendor/collection-1.19.1/lib/collection.dart' show ListEquality;
 

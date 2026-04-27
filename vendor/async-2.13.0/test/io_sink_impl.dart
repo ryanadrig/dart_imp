@@ -5,7 +5,7 @@
 @Deprecated('Tests deprecated functionality')
 library;
 
-import 'dart:io';
+import '/home/od8/test/dart/imp_local/vendor/dart_io';
 
 import 'package:async/async.dart';
 

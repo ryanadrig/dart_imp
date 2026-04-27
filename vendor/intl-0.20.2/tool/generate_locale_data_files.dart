@@ -12,7 +12,7 @@
 library;
 
 import '/home/od8/test/dart/imp_local/vendor/dart_convert/convert.dart';
-import 'dart:io';
+import '/home/od8/test/dart/imp_local/vendor/dart_io';
 
 import '/home/od8/test/dart/imp_local/vendor/intl-0.20.2/lib/date_symbol_data_local.dart';
 import '/home/od8/test/dart/imp_local/vendor/intl-0.20.2/lib/date_symbols.dart';

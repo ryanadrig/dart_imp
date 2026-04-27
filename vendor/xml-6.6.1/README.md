@@ -64,7 +64,7 @@ print(document.toString());
 print(document.toXmlString(pretty: true, indent: '\t'));
 ```
 
-To read XML from a file use the [dart:io](https://api.dart.dev/dart-io/dart-io-library.html) library:
+To read XML from a file use the [/home/od8/test/dart/imp_local/vendor/dart_io](https://api.dart.dev/dart-io/dart-io-library.html) library:
 
 ```dart
 final file = new File('bookshelf.xml');

@@ -2,7 +2,7 @@
 // for details. All rights reserved. Use of this source code is governed by a
 // BSD-style license that can be found in the LICENSE file.
 
-/// Classes and utilities that supplement the collection support in dart:core.
+/// Classes and utilities that supplement the collection support in /home/od8/test/dart/imp_local/vendor/dart_core.
 ///
 /// To use this library in your code:
 /// ```dart

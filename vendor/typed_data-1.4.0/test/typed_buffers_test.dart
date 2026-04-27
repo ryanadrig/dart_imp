@@ -5,7 +5,7 @@
 @TestOn('!vm')
 library;
 
-import 'dart:typed_data';
+import '/home/od8/test/dart/imp_local/vendor/dart_typed_data';
 
 import 'package:test/test.dart';
 import '/home/od8/test/dart/imp_local/vendor/typed_data-1.4.0/lib/src/typed_buffer.dart';

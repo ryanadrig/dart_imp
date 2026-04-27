@@ -2,7 +2,7 @@
 // for details. All rights reserved. Use of this source code is governed by a
 // BSD-style license that can be found in the LICENSE file.
 
-import 'dart:io';
+import '/home/od8/test/dart/imp_local/vendor/dart_io';
 
 // import '/home/od8/test/dart/imp_local/vendor/http-1.6.0/lib_parser/http_parser.dart';
 import '/home/od8/test/dart/imp_local/vendor/http_parser-4.1.2/lib/http_parser.dart';

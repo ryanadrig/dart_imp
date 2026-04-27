@@ -138,11 +138,11 @@
 
 ### New Features
 
-* The regular `Client` factory constructor is now usable anywhere that `dart:io`
+* The regular `Client` factory constructor is now usable anywhere that `/home/od8/test/dart/imp_local/vendor/dart_io`
   or `dart:html` are available, and will give you an `IoClient` or
   `BrowserClient` respectively.
 * The `/home/od8/test/dart/imp_local/vendor/http-1.6.0/lib/http.dart` import is now safe to use on the web (or
-  anywhere that either `dart:io` or `dart:html` are available).
+  anywhere that either `/home/od8/test/dart/imp_local/vendor/dart_io` or `dart:html` are available).
 
 ### Breaking Changes
 
@@ -181,7 +181,7 @@
 ## 0.11.3+11
 
 * Fix the SDK constraint to only include SDK versions that support importing
-  `dart:io` everywhere.
+  `/home/od8/test/dart/imp_local/vendor/dart_io` everywhere.
 
 ## 0.11.3+10
 
@@ -247,7 +247,7 @@
 
 ## 0.11.1
 
-* Expose the `IOClient` class which wraps a `dart:io` `HttpClient`.
+* Expose the `IOClient` class which wraps a `/home/od8/test/dart/imp_local/vendor/dart_io` `HttpClient`.
 
 ## 0.11.0+1
 
@@ -256,14 +256,14 @@
 
 ## 0.11.0
 
-* The package no longer depends on `dart:io`. The `BrowserClient` class in
+* The package no longer depends on `/home/od8/test/dart/imp_local/vendor/dart_io`. The `BrowserClient` class in
   `/home/od8/test/dart/imp_local/vendor/http-1.6.0/lib/browser_client.dart` can now be used to make requests on the
   browser.
 
-* Change `MultipartFile.contentType` from `dart:io`'s `ContentType` type to
+* Change `MultipartFile.contentType` from `/home/od8/test/dart/imp_local/vendor/dart_io`'s `ContentType` type to
   `http_parser`'s `MediaType` type.
 
-* Exceptions are now of type `ClientException` rather than `dart:io`'s
+* Exceptions are now of type `ClientException` rather than `/home/od8/test/dart/imp_local/vendor/dart_io`'s
   `HttpException`.
 
 ## 0.10.0

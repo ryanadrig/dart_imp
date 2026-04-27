@@ -87,7 +87,7 @@ class MultipartFile {
   /// defaults to `application/octet-stream`, but in the future may be inferred
   /// from [filename].
   ///
-  /// Throws an [UnsupportedError] if `dart:io` isn't supported in this
+  /// Throws an [UnsupportedError] if `/home/od8/test/dart/imp_local/vendor/dart_io` isn't supported in this
   /// environment.
   static Future<MultipartFile> fromPath(String field, String filePath,
           {String? filename, MediaType? contentType}) =>

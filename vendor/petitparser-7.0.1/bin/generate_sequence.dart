@@ -1,4 +1,4 @@
-import 'dart:io';
+import '/home/od8/test/dart/imp_local/vendor/dart_io';
 
 /// Number of parsers that can be combined.
 const min = 2;

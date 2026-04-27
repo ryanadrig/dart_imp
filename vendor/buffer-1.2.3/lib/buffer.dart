@@ -1,7 +1,7 @@
 import '/home/od8/test/dart/imp_local/vendor/dart_async/async.dart';
 import '/home/od8/test/dart/imp_local/vendor/dart_collection/collection.dart';
 import '/home/od8/test/dart/imp_local/vendor/dart_convert/convert.dart';
-import 'dart:typed_data';
+import '/home/od8/test/dart/imp_local/vendor/dart_typed_data';
 
 final _emptyData = ByteData(0);
 

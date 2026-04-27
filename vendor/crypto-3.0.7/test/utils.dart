@@ -2,7 +2,7 @@
 // for details. All rights reserved. Use of this source code is governed by a
 // BSD-style license that can be found in the LICENSE file.
 
-import 'dart:typed_data';
+import '/home/od8/test/dart/imp_local/vendor/dart_typed_data';
 
 import '/home/od8/test/dart/imp_local/vendor/crypto-3.0.7/lib/crypto.dart';
 import 'package:test/test.dart';

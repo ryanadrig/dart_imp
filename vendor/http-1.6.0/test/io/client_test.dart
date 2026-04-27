@@ -7,7 +7,7 @@ library;
 
 import '/home/od8/test/dart/imp_local/vendor/dart_async/async.dart';
 import '/home/od8/test/dart/imp_local/vendor/dart_convert/convert.dart';
-import 'dart:io';
+import '/home/od8/test/dart/imp_local/vendor/dart_io';
 
 import '/home/od8/test/dart/imp_local/vendor/http-1.6.0/lib/http.dart' as http;
 import '/home/od8/test/dart/imp_local/vendor/http-1.6.0/lib/io_client.dart' as http_io;
@@ -51,7 +51,7 @@ void main() {
     expect(response.request, equals(request));
     expect(response.statusCode, equals(200));
     expect(response.headers['single'], equals('value'));
-    // dart:io internally normalizes outgoing headers so that they never
+    // /home/od8/test/dart/imp_local/vendor/dart_io internally normalizes outgoing headers so that they never
     // have multiple headers with the same name, so there's no way to test
     // whether we handle that case correctly.
 
@@ -89,7 +89,7 @@ void main() {
     expect(response.request, equals(request));
     expect(response.statusCode, equals(200));
     expect(response.headers['single'], equals('value'));
-    // dart:io internally normalizes outgoing headers so that they never
+    // /home/od8/test/dart/imp_local/vendor/dart_io internally normalizes outgoing headers so that they never
     // have multiple headers with the same name, so there's no way to test
     // whether we handle that case correctly.
 

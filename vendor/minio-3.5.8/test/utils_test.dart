@@ -1,4 +1,4 @@
-import 'dart:typed_data';
+import '/home/od8/test/dart/imp_local/vendor/dart_typed_data';
 
 import '/home/od8/test/dart/imp_local/vendor/intl-0.20.2/lib/date_symbol_data_local.dart';
 import '/home/od8/test/dart/imp_local/vendor/intl-0.20.2/lib/intl.dart';

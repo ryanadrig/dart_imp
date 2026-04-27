@@ -2,7 +2,7 @@
 
 import '/home/od8/test/dart/imp_local/vendor/dart_async/async.dart';
 import '/home/od8/test/dart/imp_local/vendor/dart_convert/convert.dart';
-import 'dart:typed_data';
+import '/home/od8/test/dart/imp_local/vendor/dart_typed_data';
 
 import '/home/od8/test/dart/imp_local/vendor/convert-3.1.2/lib/convert.dart';
 import '/home/od8/test/dart/imp_local/vendor/crypto-3.0.7/lib/crypto.dart';

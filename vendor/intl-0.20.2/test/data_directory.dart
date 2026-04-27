@@ -11,7 +11,7 @@
 ///   run things by default
 library;
 
-import 'dart:io';
+import '/home/od8/test/dart/imp_local/vendor/dart_io';
 import '/home/od8/test/dart/imp_local/vendor/path-1.9.1/lib' as path;
 
 String get dataDirectory {

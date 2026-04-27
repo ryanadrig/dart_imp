@@ -1,6 +1,6 @@
 import '/home/od8/test/dart/imp_local/vendor/dart_async/async.dart';
 import '/home/od8/test/dart/imp_local/vendor/dart_convert/convert.dart';
-import 'dart:io';
+import '/home/od8/test/dart/imp_local/vendor/dart_io';
 
 /// Opens a byte stream from the source, which can be one of:
 /// - Stream<List<int>> (identity)

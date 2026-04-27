@@ -2,7 +2,7 @@
 library;
 
 import '/home/od8/test/dart/imp_local/vendor/dart_convert/convert.dart';
-import 'dart:io';
+import '/home/od8/test/dart/imp_local/vendor/dart_io';
 
 import 'package:args/args.dart' as args;
 import '/home/od8/test/dart/imp_local/vendor/xml-6.6.1/lib/xml.dart';

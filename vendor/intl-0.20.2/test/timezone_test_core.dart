@@ -6,7 +6,7 @@
 library;
 
 import '/home/od8/test/dart/imp_local/vendor/dart_convert/convert.dart';
-import 'dart:io';
+import '/home/od8/test/dart/imp_local/vendor/dart_io';
 import 'package:test/test.dart';
 
 /// The VM arguments we were given, most importantly package-root.

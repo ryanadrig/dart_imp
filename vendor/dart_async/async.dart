@@ -9,7 +9,7 @@
 /// of asynchronous programming in Dart. They are supported
 /// directly in the language through `async` and `async*`
 /// functions, and are available to all libraries through
-/// the `dart:core` library.
+/// the `/home/od8/test/dart/imp_local/vendor/dart_core` library.
 ///
 /// This library provides further tools for creating, consuming
 /// and transforming futures and streams, as well as direct access to
@@ -28,7 +28,7 @@
 /// when it completes at some time in the future.
 /// Futures are often used for APIs that are implemented using a
 /// different thread or isolate (e.g., the asynchronous I/O
-/// operations of `dart:io` or HTTP requests of `dart:html`).
+/// operations of `/home/od8/test/dart/imp_local/vendor/dart_io` or HTTP requests of `dart:html`).
 ///
 /// Many methods in the Dart libraries return `Future`s when
 /// performing tasks. For example, when binding an `HttpServer`

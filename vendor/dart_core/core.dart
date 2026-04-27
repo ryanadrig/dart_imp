@@ -57,7 +57,7 @@
 ///
 /// ## Collections
 ///
-/// The `dart:core` library provides basic collections,
+/// The `/home/od8/test/dart/imp_local/vendor/dart_core` library provides basic collections,
 /// such as [List], [Map], and [Set].
 ///
 /// A [List] is an ordered collection of objects, with a length.
@@ -87,7 +87,7 @@
 ///                  'Harry Potter': 'Ron and Hermione'};
 /// ```
 /// In addition to these classes,
-/// `dart:core` contains [Iterable],
+/// `/home/od8/test/dart/imp_local/vendor/dart_core` contains [Iterable],
 /// an interface that defines functionality
 /// common in collections of objects.
 /// Examples include the ability
@@ -118,7 +118,7 @@
 /// var timeRemaining = const Duration(hours: 56, minutes: 14);
 /// ```
 /// In addition to [DateTime] and [Duration],
-/// `dart:core` contains the [Stopwatch] class for measuring elapsed time.
+/// `/home/od8/test/dart/imp_local/vendor/dart_core` contains the [Stopwatch] class for measuring elapsed time.
 ///
 /// ## Uri
 ///
@@ -139,7 +139,7 @@
 /// [Built-in Types](https://dart.dev/language/built-in-types).
 ///
 /// Also, check out the
-/// [introduction to `dart:core`](https://dart.dev/libraries/dart-core)
+/// [introduction to `/home/od8/test/dart/imp_local/vendor/dart_core`](https://dart.dev/libraries/dart-core)
 /// for more coverage of types in this library.
 ///
 /// The [Dart Language Specification](https://dart.dev/resources/language/spec)

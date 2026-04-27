@@ -1,7 +1,7 @@
 name: http_multi_server
 version: 3.2.2
 description: >-
-  A dart:io HttpServer wrapper that handles requests from multiple servers.
+  A /home/od8/test/dart/imp_local/vendor/dart_io HttpServer wrapper that handles requests from multiple servers.
 repository: https://github.com/dart-lang/http/tree/master/pkgs/http_multi_server
 
 environment:

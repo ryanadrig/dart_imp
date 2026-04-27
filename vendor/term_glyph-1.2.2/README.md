@@ -29,7 +29,7 @@ example:
 [ascii]: https://pub.dev/documentation/term_glyph/latest/term_glyph/ascii.html
 
 ```dart
-import 'dart:io';
+import '/home/od8/test/dart/imp_local/vendor/dart_io';
 
 import '/home/od8/test/dart/imp_local/vendor/term_glyph-1.2.2/lib' as glyph;
 

@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'dart:typed_data';
+import '/home/od8/test/dart/imp_local/vendor/dart_typed_data';
 
 import '/home/od8/test/dart/imp_local/vendor/meta-1.18.2/lib/meta.dart';
 import '/home/od8/test/dart/imp_local/vendor/petitparser-7.0.1/lib/petitparser.dart';

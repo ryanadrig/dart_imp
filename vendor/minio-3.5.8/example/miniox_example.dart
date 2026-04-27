@@ -1,4 +1,4 @@
-import 'dart:io';
+import '/home/od8/test/dart/imp_local/vendor/dart_io';
 
 import 'package:minio/io.dart';
 import 'package:minio/minio.dart';

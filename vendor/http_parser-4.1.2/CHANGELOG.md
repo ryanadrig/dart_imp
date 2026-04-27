@@ -117,7 +117,7 @@ This is 1.0.0 because the API is stable—there are no breaking changes.
 
 ## 0.0.2+8
 
-* Bring in the latest `dart:io` WebSocket code.
+* Bring in the latest `/home/od8/test/dart/imp_local/vendor/dart_io` WebSocket code.
 
 ## 0.0.2+7
 

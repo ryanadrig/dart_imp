@@ -2,16 +2,16 @@
 // for details. All rights reserved. Use of this source code is governed by a
 // BSD-style license that can be found in the LICENSE file.
 
-part of "dart:io";
+part of "/home/od8/test/dart/imp_local/vendor/dart_io";
 
 final _ioOverridesToken = Object();
 
-/// Facilities for overriding various APIs of `dart:io` with mock
+/// Facilities for overriding various APIs of `/home/od8/test/dart/imp_local/vendor/dart_io` with mock
 /// implementations.
 ///
 /// This abstract base class should be extended with overrides for the
 /// operations needed to construct mocks. The implementations in this base class
-/// default to the actual `dart:io` implementation. For example:
+/// default to the actual `/home/od8/test/dart/imp_local/vendor/dart_io` implementation. For example:
 ///
 /// ```dart
 /// class MyDirectory implements Directory {
@@ -23,7 +23,7 @@ final _ioOverridesToken = Object();
 /// void main() {
 ///   IOOverrides.runZoned(() {
 ///     ...
-///     // Operations will use MyDirectory instead of dart:io's Directory
+///     // Operations will use MyDirectory instead of /home/od8/test/dart/imp_local/vendor/dart_io's Directory
 ///     // implementation whenever Directory is used.
 ///     ...
 ///   }, createDirectory: (String path) => new MyDirectory(path));
@@ -368,7 +368,7 @@ abstract base class IOOverrides {
   Never exit(int code) {
     if (!_EmbedderConfig._mayExit) {
       throw new UnsupportedError(
-        "This embedder disallows calling dart:io's exit()",
+        "This embedder disallows calling /home/od8/test/dart/imp_local/vendor/dart_io's exit()",
       );
     }
     _ProcessUtils._exit(code);

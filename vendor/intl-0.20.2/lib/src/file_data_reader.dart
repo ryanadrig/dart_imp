@@ -6,7 +6,7 @@
 /// be run in the browser.
 library;
 
-import 'dart:io';
+import '/home/od8/test/dart/imp_local/vendor/dart_io';
 
 import '/home/od8/test/dart/imp_local/vendor/path-1.9.1/lib';
 

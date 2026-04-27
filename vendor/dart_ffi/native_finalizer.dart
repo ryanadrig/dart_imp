@@ -242,7 +242,7 @@ typedef NativeFinalizerFunction =
 /// this callback is guaranteed to be called for each object in that isolate
 /// group that the finalizer is still attached to.
 ///
-/// Compared to the [Finalizer] from `dart:core`, which makes no promises to
+/// Compared to the [Finalizer] from `/home/od8/test/dart/imp_local/vendor/dart_core`, which makes no promises to
 /// ever call an attached callback, this native finalizer promises that all
 /// attached finalizers are definitely called at least once before the isolate
 /// group shuts down, and the callbacks are called as soon as possible after
